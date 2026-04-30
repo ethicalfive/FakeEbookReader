@@ -1,0 +1,6 @@
+{
+  "name": "Inkweaver AI Reader",
+  "description": "An AI-powered ebook reader that weaves entire fictional worlds. Generate complete books with immersive narratives, custom metadata, and atmospheric covers using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
